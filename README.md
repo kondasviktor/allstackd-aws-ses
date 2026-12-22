@@ -2,7 +2,7 @@
 
 **Product site:** [https://allstackd.com](https://allstackd.com)
 
-Bring any agent (Claude, ChatGPT, Hermes, OpenClaw, Cursor, Codex or your own) and give it its own inbox inside **your** AWS account. Mail arrives through Amazon SES into your S3 bucket, your agent reads it and drafts replies, and **nothing is sent until a person approves it.** SES health monitoring is free.
+Bring any agent (Claude, ChatGPT, Hermes, OpenClaw, Cursor, Codex or your own) and give it its own inbox inside **your** AWS account. Mail arrives through Amazon SES into your S3 bucket, your agent reads it and drafts replies, and **nothing is sent until a person approves it.**
 
 > This repository is a public landing page for discoverability. It is **not** the AllStackd product and contains **no source code**, APIs or CloudFormation templates. The product is proprietary. The documentation on the site is the source of truth.
 
@@ -32,7 +32,7 @@ Not for cold email, purchased lists, bulk marketing or people without an AWS acc
 
 ## Plans
 
-Free: 3 inboxes, 1,000 messages a month, SES health monitoring. Builder and Team add inboxes, volume, auto-send to allowlisted recipients, custom policies and audit. See [allstackd.com](https://allstackd.com) for current pricing.
+Builder (€19 a month) and Team (€49 a month) each start with a 7-day trial; a card is required and nothing is charged if you cancel in time. There is no free plan. Team adds more inboxes and volume, org-wide policy and audit export. See [allstackd.com](https://allstackd.com) for current pricing.
 
 ## Developer surfaces
 
@@ -63,7 +63,7 @@ Connector pack (MIT, no product source): [github.com/kondasviktor/allstackd-plug
 | Docs | [https://allstackd.com/docs](https://allstackd.com/docs) |
 | Guides (Strands, AgentCore, DIY SES, approval, prompt injection) | [https://allstackd.com/guides](https://allstackd.com/guides) |
 | Security | [https://allstackd.com/security](https://allstackd.com/security) |
-| Sign up (free, no card) | [https://allstackd.com/sign-up](https://allstackd.com/sign-up) |
+| Sign up | [https://allstackd.com/sign-up](https://allstackd.com/sign-up) |
 | Support | support@allstackd.com |
 
 ## Keywords
