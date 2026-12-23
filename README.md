@@ -17,7 +17,7 @@ Agent (Claude, ChatGPT, Cursor, Grok, your own) ◄── MCP / REST ───�
 ```
 
 - **Your AWS account.** Receiving, storage and sending run in your SES and S3. AWS bills them to you.
-- **Metadata only.** AllStackd stores addresses, timestamps and thread structure. Message bodies and attachments are read on demand from your bucket and never stored by AllStackd.
+- **Agent mail stays yours.** AllStackd stores addresses, subjects (you can turn that off), timestamps and thread structure. Message bodies and attachments are read on demand from your bucket and never stored by AllStackd.
 - **Human approval.** Every reply waits for a person by default. Agents can draft and request a send; they can never approve, change a policy or turn off the kill switch.
 - **Guardrails on the server.** Replies only to people already in the thread, a recipient cap, no BCC or attachments, daily and per-thread limits, secret scanners, loop protection, a reputation breaker and an organization kill switch.
 - **No access keys.** You connect with a reviewable CloudFormation role and an External ID.
@@ -32,7 +32,7 @@ Not for cold email, purchased lists, bulk marketing or people without an AWS acc
 
 ## Plans
 
-Builder (€19 a month) and Team (€49 a month) each start with a 7-day trial; a card is required and nothing is charged if you cancel in time. There is no free plan. Team adds more inboxes and volume, org-wide policy and audit export. See [allstackd.com](https://allstackd.com) for current pricing.
+The first inbox needs no card: it includes 20 approved replies in total. After that, Builder (€19 a month) and Team (€49 a month) each start with a 7-day trial; the trial asks for a card and nothing is charged if you cancel in time. There is no free plan. Team adds more inboxes and volume, org-wide policy and audit export. See [allstackd.com](https://allstackd.com) for current pricing.
 
 ## Developer surfaces
 
