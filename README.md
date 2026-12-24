@@ -32,7 +32,7 @@ Not for cold email, purchased lists, bulk marketing or people without an AWS acc
 
 ## Plans
 
-The first inbox needs no card: it includes 20 approved replies in total. After that, Builder (€19 a month) and Team (€49 a month) each start with a 7-day trial; the trial asks for a card and nothing is charged if you cancel in time. There is no free plan. Team adds more inboxes and volume, org-wide policy and audit export. See [allstackd.com](https://allstackd.com) for current pricing.
+The Free plan needs no card and has no end date: one inbox and 200 messages a month, received and sent together, with a person approving every email. Builder (€19 a month) and Team (€49 a month) add more inboxes and volume, automatic sending to people you allow, the Email API and broadcasts. Paid plans are charged from the day you upgrade. Team also adds an org-wide policy, invited approvers and audit export. See [allstackd.com](https://allstackd.com) for current pricing.
 
 ## Developer surfaces
 
